@@ -99,7 +99,7 @@ hr {
     border: 1px solid;
     background: linear-gradient(169.44deg, rgba(58, 129, 191, 0.08) 1.85%, rgba(65, 48, 90, 0.08) 98.72%);
     border-radius: 35px;
-    max-height: 450px;
+    max-height: 230px;
     max-width: 50%;
     overflow: hidden;
 }
@@ -119,4 +119,19 @@ hr {
     to {
         transform: translateX(0px);
    }
+}
+
+.inner-hero {
+    align-items: center;
+}
+
+.comment{
+    margin: 24px 0;
+    font-family: Poppins;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0.5px;
+    text-align: left;    
 }
