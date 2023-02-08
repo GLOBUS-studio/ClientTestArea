@@ -66,3 +66,7 @@ body {
 .hero {
     padding-top: 100px;
 }
+
+.footer-hr {
+    border: 1px solid white;
+}
