@@ -17,7 +17,7 @@ $f3->set('ENCODING','UTF-8');
 
 $f3->route('GET /',
     function() {
-        echo \Template::instance()->render('template.htm');
+        echo \Template::instance()->render('template.html');
     }
 );
 
