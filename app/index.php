@@ -1,7 +1,7 @@
 <?php
 
 /*
-    GLOBUS.studio p3128
+    GLOBUS.studio TEST AREA
     2023
 */
 
@@ -19,22 +19,6 @@ $f3->route('GET /',
     function() {
         echo \Template::instance()->render('template.htm');
     }
-);
-
-$f3->route('POST /',
-    function() {
-        $file = $this->f3->get('POST.attachments');
-        $web = \Web::instance();
-        $formFieldName = "file-input";
-        $files = $web->receive(function($file,$formFieldName){
-           var_dump($file);
-        });       
-    }
-);
-
-// download attach file
-$f3->route('PUT /upload/@filename',
-	function() use($web) { $web->receive(); }
 );
 
 $f3->run();
