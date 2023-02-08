@@ -83,3 +83,11 @@ hr {
     margin: 0px;
     color: white;
 }
+
+.infobox {
+    animation-name: leftslide;
+    animation-duration: 0.8s;
+    max-height: 500px;
+    max-width: 55%;
+    overflow: hidden;
+}
