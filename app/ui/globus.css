@@ -103,3 +103,20 @@ hr {
     max-width: 50%;
     overflow: hidden;
 }
+
+@keyframes leftslide {
+    from {
+        transform: translateX(-700px);
+   }
+    to {
+        transform: translateX(0px);
+   }
+}
+@keyframes rightslide {
+    from {
+        transform: translateX(550px);
+   }
+    to {
+        transform: translateX(0px);
+   }
+}
