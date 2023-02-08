@@ -75,4 +75,11 @@ body {
     width: auto;
     max-width: 680px;
     padding: 0 15px;
-  }
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid white;
+    margin: 0px;
+    color: white;
+}
