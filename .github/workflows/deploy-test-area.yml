@@ -1,4 +1,4 @@
-name: DEPLOY
+name: deploy-test-area
 
 on:
   push:
@@ -14,5 +14,5 @@ jobs:
       - run: mkdir "$HOME/.ssh"
       - run: echo "${{ secrets.TESTAREA }}" > "$HOME/.ssh/key"
       - run: chmod 600 "$HOME/.ssh/key"	  
-      - run: cd app && rsync -e "ssh -p 3333 -i $HOME/.ssh/key -o StrictHostKeyChecking=no" --archive --compress --update . TEST@195.245.113.112:/home/TEST/web/p3128.our-clients-are.top/public_html
+      - run: cd app && rsync -e "ssh -p 3333 -i $HOME/.ssh/key -o StrictHostKeyChecking=no" --archive --compress --update . TEST@195.245.113.112:/home/TEST/web/our-clients-are.top/public_html
       
