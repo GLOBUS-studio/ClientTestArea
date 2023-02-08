@@ -1,2 +1,2 @@
 # ClientTestArea
-Custom landing for GS cusomers
+Custom landing for GS customers
