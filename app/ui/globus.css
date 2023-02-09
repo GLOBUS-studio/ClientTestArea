@@ -32,6 +32,7 @@ body {
     -webkit-text-fill-color: transparent;
     font-weight: 700;
     font-size: 32px;
+    margin: 0px !important;
 }
 
 .h1{
@@ -154,7 +155,10 @@ hr {
     }    
     .inner-hero {
         justify-content: center!important;
-    }    
+    }  
+    .hero {
+        padding-top: 46px;
+    }      
 }
 
 /* SAFARI */
