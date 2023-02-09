@@ -5,8 +5,8 @@ body {
 
 .landingpage {
     background-color: #1f1d2b;
-	-webkit-animation: color-change-2x 5s linear infinite alternate both;
-	        animation: color-change-2x 5s linear infinite alternate both;
+	/*-webkit-animation: color-change-2x 5s linear infinite alternate both;
+	        animation: color-change-2x 5s linear infinite alternate both;*/
 }
 
 .landingpage::before {
