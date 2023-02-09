@@ -64,7 +64,7 @@ body {
 }
 
 .hero {
-    padding-top: 100px;
+    padding-top: 60px;
 }
 
 .footer-hr {
@@ -96,7 +96,6 @@ hr {
     animation-name: rightslide;
     animation-duration: 0.8s;
     padding: 14px;
-    border: 1px solid;
     background: linear-gradient(169.44deg, rgba(58, 129, 191, 0.08) 1.85%, rgba(65, 48, 90, 0.08) 98.72%);
     border-radius: 35px;
     max-height: 300px;
