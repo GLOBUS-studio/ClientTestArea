@@ -137,6 +137,12 @@ hr {
     align-items: center;
 }
 
+@media (min-width: 992px){
+    .inner-hero {
+        justify-content: center!important;
+    }
+}
+
 .comment{
     margin: 24px 0;
     font-family: Poppins;
@@ -165,6 +171,12 @@ hr {
     font-size: 30px;
     line-height: 40px;
     color: #fff;
+}
+
+@media (min-width: 992px){
+    .footer-main {
+        max-width: 100% !important;
+    }   
 }
 
 .footer-navigate {
