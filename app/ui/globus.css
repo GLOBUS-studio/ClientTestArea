@@ -144,3 +144,13 @@ hr {
     line-height: 36px;
     color: #828282;
 }
+
+.footer-main {
+    max-width: 40%;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 40px;
+    color: #fff;
+}
