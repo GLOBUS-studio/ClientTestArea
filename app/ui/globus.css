@@ -187,6 +187,26 @@ hr {
     display: flex;
 }
 
+.footer-h {
+    margin: 0;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #fff;
+}
+
+.footer-p {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.03em;
+    color: #d7d7d7;   
+}
+
 @media (-webkit-min-device-pixel-ratio: 2) { 
     .h1{
         margin: 0;
