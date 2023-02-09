@@ -259,11 +259,11 @@ hr {
     100% {
       background: #252954;
     }
-  }
+}
 
 /* ONLY LARGE */  
 
-@media (min-width: 992px){
+@media (min-width: 992px) {
     .landingpage::after {
         content: "";
         position: absolute;
@@ -274,7 +274,10 @@ hr {
         background-color: #18b2de;
         filter: blur(80px);
     }
-    .footer-navigate-mobile{
+    .footer-navigate-mobile {
         display: none;
-    }      
+    }  
+    .button-navigate-mobile {
+        display: none;
+    }         
 }
