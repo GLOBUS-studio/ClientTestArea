@@ -109,6 +109,7 @@ hr {
     font-size: 12px;
     line-height: 36px;
     color: #828282;
+    cursor: pointer;
 }
 
 .footer-main {
