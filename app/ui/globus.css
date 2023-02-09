@@ -118,18 +118,18 @@ hr {
 
 @-webkit-keyframes color-change-2x {
     0% {
-      background: #19dcea;
+      background: #1f1d2b;
     }
     100% {
-      background: #b22cff;
+      background: #252954;
     }
   }
   @keyframes color-change-2x {
     0% {
-      background: #19dcea;
+      background: #1f1d2b;
     }
     100% {
-      background: #b22cff;
+      background: #252954;
     }
   }
 
