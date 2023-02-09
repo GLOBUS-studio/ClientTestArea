@@ -279,5 +279,6 @@ hr {
     }  
     .button-navigate-mobile {
         display: none;
+        margin: auto;
     }         
 }
