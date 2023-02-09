@@ -4,13 +4,7 @@ body {
 }
 
 .landingpage {
-    margin: 0 auto;
-    padding: 0 80px;
-    position: relative;
-    overflow-y: auto;
-    overflow-x: hidden;
     background-color: #1f1d2b;
-    height: 100vh;
 }
 
 .landingpage::before {
