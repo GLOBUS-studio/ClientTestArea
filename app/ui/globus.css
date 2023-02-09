@@ -190,10 +190,20 @@ hr {
     .h1{
         margin: 0;
         color: #fff;
+        font-family: 'Poppins';
         font-size: 48px;
         font-weight: 600;
         line-height: 55px;
         letter-spacing: -1px;
         text-align: left;
     }
+    .footer-main {
+        max-width: 40%;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 28px;
+        color: #fff;
+    }    
 }
