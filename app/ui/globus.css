@@ -78,6 +78,7 @@ hr {
     max-height: 500px;
     max-width: 55%;
     overflow: hidden;
+    webkit-animation: leftslide 0.8s linear;
 }
 
 .logobox {
@@ -88,6 +89,7 @@ hr {
     border-radius: 35px;
     max-height: 300px;
     overflow: hidden;
+    webkit-animation: rightslide 0.8s linear;
 }
 
 .inner-hero {
