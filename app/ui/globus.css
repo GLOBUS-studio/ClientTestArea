@@ -228,4 +228,7 @@ hr {
         background-color: #18b2de;
         filter: blur(80px);
     }
+    .footer-navigate-mobile{
+        display: none;
+    }      
 }
