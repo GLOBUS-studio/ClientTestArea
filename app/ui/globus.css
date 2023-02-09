@@ -162,7 +162,7 @@ hr {
     color: #fff;
 }
 
-.box .infobox-createbtn {
+.infobox-createbtn {
     cursor: pointer;
     margin-left: 20px;
     display: flex;
