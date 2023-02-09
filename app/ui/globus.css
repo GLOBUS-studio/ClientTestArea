@@ -5,10 +5,8 @@ body {
 
 .landingpage {
     background-color: #1f1d2b;
-    -webkit-animation: fadeInFromNone 1.5s ease-out;
-    -moz-animation: fadeInFromNone 1.5s ease-out;
-    -o-animation: fadeInFromNone 1.5s ease-out;
-    animation: fadeInFromNone 1.5s ease-out;    
+	-webkit-animation: color-change-2x 5s linear infinite alternate both;
+	        animation: color-change-2x 5s linear infinite alternate both;
 }
 
 .landingpage::before {
@@ -118,42 +116,22 @@ hr {
    }
 }
 
-@-webkit-keyframes fadeInFromNone {
+@-webkit-keyframes color-change-2x {
     0% {
-        opacity: 0;
+      background: #19dcea;
     }
     100% {
-        opacity: 1;
+      background: #b22cff;
     }
-}
-
-@-moz-keyframes fadeInFromNone {
+  }
+  @keyframes color-change-2x {
     0% {
-        opacity: 0;
+      background: #19dcea;
     }
     100% {
-        opacity: 1;
+      background: #b22cff;
     }
-}
-
-@-o-keyframes fadeInFromNone {
-    0% {
-        opacity: 0;
-    }
-
-    100% {
-        opacity: 1;
-    }
-}
-
-@keyframes fadeInFromNone {
-    0% {
-        opacity: 0;
-    }
-    100% {
-        opacity: 1;
-    }
-}
+  }
 
 .inner-hero {
     align-items: center;
