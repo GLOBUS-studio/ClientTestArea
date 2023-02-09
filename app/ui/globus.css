@@ -99,48 +99,8 @@ hr {
     overflow: hidden;
 }
 
-@keyframes leftslide {
-    from {
-        transform: translateX(-700px);
-   }
-    to {
-        transform: translateX(0px);
-   }
-}
-@keyframes rightslide {
-    from {
-        transform: translateX(550px);
-   }
-    to {
-        transform: translateX(0px);
-   }
-}
-
-@-webkit-keyframes color-change-2x {
-    0% {
-      background: #1f1d2b;
-    }
-    100% {
-      background: #252954;
-    }
-  }
-  @keyframes color-change-2x {
-    0% {
-      background: #1f1d2b;
-    }
-    100% {
-      background: #252954;
-    }
-  }
-
 .inner-hero {
     align-items: center;
-}
-
-@media (max-width: 992px){
-    .inner-hero {
-        justify-content: center!important;
-    }
 }
 
 .comment{
@@ -178,20 +138,6 @@ hr {
     display: flex;
 }
 
-
-@media (max-width: 992px){
-    .footer-main {
-        max-width: 100% !important;
-    }
-    .nav-gs {
-        justify-content: center!important;
-    }
-
-    .footer-navigate-desktop{
-        display: none;
-    }    
-}
-
 .footer-h {
     margin: 0;
     font-family: 'Poppins';
@@ -212,6 +158,25 @@ hr {
     letter-spacing: 0.03em;
     color: #d7d7d7;   
 }
+
+/* MOBILE */
+
+@media (max-width: 992px){
+    .footer-main {
+        max-width: 100% !important;
+    }
+    .nav-gs {
+        justify-content: center!important;
+    }
+    .footer-navigate-desktop{
+        display: none;
+    }    
+    .inner-hero {
+        justify-content: center!important;
+    }    
+}
+
+/* SAFARI */
 
 @media (-webkit-min-device-pixel-ratio: 2) { 
     .h1{
@@ -235,3 +200,39 @@ hr {
         padding-bottom: 7px;
     }    
 }
+
+/* ANIMATIONS */
+
+@keyframes leftslide {
+    from {
+        transform: translateX(-700px);
+   }
+    to {
+        transform: translateX(0px);
+   }
+}
+@keyframes rightslide {
+    from {
+        transform: translateX(550px);
+   }
+    to {
+        transform: translateX(0px);
+   }
+}
+
+@-webkit-keyframes color-change-2x {
+    0% {
+      background: #1f1d2b;
+    }
+    100% {
+      background: #252954;
+    }
+  }
+  @keyframes color-change-2x {
+    0% {
+      background: #1f1d2b;
+    }
+    100% {
+      background: #252954;
+    }
+  }
