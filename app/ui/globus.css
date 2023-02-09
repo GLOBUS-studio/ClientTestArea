@@ -144,6 +144,45 @@ hr {
     color: #d7d7d7;   
 }
 
+.infobox-btnwrapper {
+    display: flex;
+}
+
+.infobox-explorebtn {
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1f1d2b;
+    padding: 8px 38px;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: -1px;
+    color: #fff;
+}
+
+.box .infobox-createbtn {
+    cursor: pointer;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    padding: 8px 38px;
+    border: 1px solid #d7d7d7;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: -1px;
+    color: #fff;
+}
+
+.selected-btn {
+    border: none;
+    background: linear-gradient(103.91deg, #9b51e0 21.01%, rgba(48, 129, 237, 0.8) 100%);
+}
+
 /* MOBILE */
 
 @media (max-width: 992px){
