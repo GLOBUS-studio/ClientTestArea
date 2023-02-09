@@ -200,7 +200,10 @@ hr {
     }  
     .hero {
         padding-top: 46px;
-    }      
+    }   
+    .button-navigate-mobile {
+        margin: auto;
+    }     
 }
 
 /* SAFARI */
@@ -279,6 +282,5 @@ hr {
     }  
     .button-navigate-mobile {
         display: none;
-        margin: auto;
     }         
 }
