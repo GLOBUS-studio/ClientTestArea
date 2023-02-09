@@ -1,3 +1,8 @@
+* {
+    font-family: 'Poppins' !important;
+    font-style: normal;
+}
+
 body {
     margin: 0px;
     background-color: #252954;
@@ -20,32 +25,17 @@ body {
     background-color: #fb37ff;
 }
 
-@media (min-width: 992px){
-    .landingpage::after {
-        content: "";
-        position: absolute;
-        width: 123px;
-        height: 123px;
-        left: 80%;
-        top: 550px;
-        background-color: #18b2de;
-        filter: blur(80px);
-    }
-}
 .navbar-brand {
     height: 100%;
     background: linear-gradient(93.51deg, #9b51e0 2.84%, #3081ed 99.18%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    font-family: 'Poppins';
-    font-style: normal;
     font-weight: 700;
     font-size: 32px;
 }
 
 .h1{
     margin: 0;
-    font-family: 'Poppins';
     color: #fff;
     font-size: 65px;
     font-weight: 600;
@@ -105,7 +95,6 @@ hr {
 
 .comment{
     margin: 24px 0;
-    font-family: Poppins;
     color: #fff;
     font-size: 16px;
     font-weight: 400;
@@ -115,8 +104,6 @@ hr {
 }
 
 .footer-cr {
-    font-family: 'Poppins';
-    font-style: normal;
     font-weight: 400;
     font-size: 12px;
     line-height: 36px;
@@ -125,8 +112,6 @@ hr {
 
 .footer-main {
     max-width: 40%;
-    font-family: 'Poppins';
-    font-style: normal;
     font-weight: 500;
     font-size: 30px;
     line-height: 40px;
@@ -140,8 +125,6 @@ hr {
 
 .footer-h {
     margin: 0;
-    font-family: 'Poppins';
-    font-style: normal;
     font-weight: 400;
     font-size: 20px;
     line-height: 30px;
@@ -150,8 +133,6 @@ hr {
 }
 
 .footer-p {
-    font-family: 'Poppins';
-    font-style: normal;
     font-weight: 400;
     font-size: 12px;
     line-height: 18px;
@@ -182,7 +163,6 @@ hr {
     .h1{
         margin: 0;
         color: #fff;
-        font-family: 'Poppins';
         font-size: 48px;
         font-weight: 600;
         line-height: 55px;
@@ -191,8 +171,6 @@ hr {
     }
     .footer-main {
         max-width: 40%;
-        font-family: 'Poppins';
-        font-style: normal;
         font-weight: 500;
         font-size: 24px;
         line-height: 28px;
@@ -236,3 +214,18 @@ hr {
       background: #252954;
     }
   }
+
+/* ONLY LARGE */  
+
+@media (min-width: 992px){
+    .landingpage::after {
+        content: "";
+        position: absolute;
+        width: 123px;
+        height: 123px;
+        left: 80%;
+        top: 550px;
+        background-color: #18b2de;
+        filter: blur(80px);
+    }
+}
