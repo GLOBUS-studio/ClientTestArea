@@ -176,7 +176,10 @@ hr {
 @media (max-width: 992px){
     .footer-main {
         max-width: 100% !important;
-    }   
+    } 
+    .nav-gs {
+        justify-content: center!important;
+    }  
 }
 
 .footer-navigate {
