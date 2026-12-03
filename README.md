@@ -2,8 +2,9 @@
 
 Static landing page for the GLOBUS.studio customer test area.
 
+![GLOBUS.studio customer test area](app/og-test-area-1200x630.jpg)
+
 - Website: [globus.studio](https://globus.studio)
-- Live test area: [our-clients-are.top](https://our-clients-are.top)
 
 ## Structure
 
