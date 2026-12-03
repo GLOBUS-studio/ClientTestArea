@@ -2,6 +2,9 @@
 
 Static landing page for the GLOBUS.studio customer test area.
 
+- Website: [globus.studio](https://globus.studio)
+- Live test area: [our-clients-are.top](https://our-clients-are.top)
+
 ## Structure
 
 - `app/index.html` — the page
@@ -47,3 +50,7 @@ npm test
 
 Tests are intentionally local-only. The deploy workflow copies `app/` and must
 not run the test suite.
+
+## License
+
+[MIT](LICENSE) © 2026 Yevhen Leonidov

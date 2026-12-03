@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "description": "Static customer test area landing page for GLOBUS.studio",
+  "homepage": "https://globus.studio",
+  "author": "Yevhen Leonidov",
+  "license": "MIT",
   "scripts": {
     "serve": "node tools/serve.mjs",
     "screenshot": "node tools/screenshot.mjs",
