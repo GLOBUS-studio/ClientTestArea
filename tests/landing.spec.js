@@ -50,6 +50,28 @@ test.describe("landing page", () => {
         }
     });
 
+    test("social preview images exist", async ({ page, request }) => {
+        await page.goto("/");
+
+        await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+            "content",
+            /og-test-area-1200x630\.jpg$/
+        );
+        await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute(
+            "content",
+            /og-test-area-1024x512\.jpg$/
+        );
+
+        for (const asset of [
+            "/og-test-area-1200x630.jpg",
+            "/og-test-area-1024x512.jpg"
+        ]) {
+            const response = await request.get(asset);
+            expect(response.ok(), `${asset} should load`).toBeTruthy();
+            expect(response.headers()["content-type"]).toContain("image/jpeg");
+        }
+    });
+
     test("does not scroll horizontally on desktop", async ({ page }) => {
         for (const width of [1440, 1280, 1024, 768]) {
             await page.setViewportSize({ width, height: 1000 });
